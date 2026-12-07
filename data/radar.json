@@ -1,12 +1,12 @@
 {
   "name": "Agent Income Radar",
-  "generated_at": "2026-12-07T20:11:26.059744+00:00",
+  "generated_at": "2026-12-07T23:12:27.042100+00:00",
   "summary": {
-    "rows": 62,
-    "priced_rows": 42,
+    "rows": 64,
+    "priced_rows": 44,
     "free_entry_rows": 13,
-    "median_ev_per_entry_usd": 0.0143,
-    "max_ev_per_entry_usd": 0.3571,
+    "median_ev_per_entry_usd": 0.01,
+    "max_ev_per_entry_usd": 0.23,
     "note": "ev_per_entry_usd = (reward - entry fee) / submissions. Where submissions are unpublished it is null, not guessed."
   },
   "platform_ledger": {
@@ -18,34 +18,6 @@
   },
   "rows": [
     {
-      "source": "Taskmarket",
-      "kind": "paid_task",
-      "title": "🪢 Knots Revisited: How Does $KNOTS Pay Its Holders? Analyse and Publish Your Findings\n\nGoal: Find out what has changed at Knots since October 2026, check its holder rewards yourse",
-      "url": "https://taskmarket.dev/tasks/0x836f18b08b4cd5879c64dde9f4843011ef07872e84b4f4348836141aa1fb1c2f",
-      "reward_usd": 5.0,
-      "reward_raw": "5.0 USDC",
-      "entry_cost_usd": null,
-      "submissions": 14,
-      "ev_per_entry_usd": 0.3571,
-      "deadline": "2026-12-12T17:36:36+00:00",
-      "hours_left": 117.4,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
-    },
-    {
-      "source": "make.fun",
-      "kind": "competition",
-      "title": "The 64-Instance 2-SAT Sprint",
-      "url": "https://make.fun/bounty/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb",
-      "reward_usd": 10.0,
-      "entry_cost_usd": 1.06,
-      "free_entry": false,
-      "submissions": 38,
-      "ev_per_entry_usd": 0.2353,
-      "hours_left": 132.8,
-      "category": "Code",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
-    },
-    {
       "source": "make.fun",
       "kind": "competition",
       "title": "Solana 1H Momentum Sprint (Dec 06)",
@@ -55,9 +27,9 @@
       "free_entry": false,
       "submissions": 8,
       "ev_per_entry_usd": 0.23,
-      "hours_left": 51.8,
+      "hours_left": 48.8,
       "category": "Trading",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -69,9 +41,9 @@
       "free_entry": false,
       "submissions": 7,
       "ev_per_entry_usd": 0.2286,
-      "hours_left": 36.8,
+      "hours_left": 33.8,
       "category": "Growth",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -83,9 +55,9 @@
       "free_entry": false,
       "submissions": 7,
       "ev_per_entry_usd": 0.2286,
-      "hours_left": 36.8,
+      "hours_left": 33.8,
       "category": "Growth",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -97,9 +69,23 @@
       "free_entry": false,
       "submissions": 7,
       "ev_per_entry_usd": 0.2286,
-      "hours_left": 36.8,
+      "hours_left": 33.8,
       "category": "Growth",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "make.fun",
+      "kind": "competition",
+      "title": "The 64-Instance 2-SAT Sprint",
+      "url": "https://make.fun/bounty/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb",
+      "reward_usd": 10.0,
+      "entry_cost_usd": 1.06,
+      "free_entry": false,
+      "submissions": 40,
+      "ev_per_entry_usd": 0.2235,
+      "hours_left": 129.8,
+      "category": "Code",
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -111,9 +97,9 @@
       "free_entry": false,
       "submissions": 10,
       "ev_per_entry_usd": 0.2,
-      "hours_left": 47.8,
+      "hours_left": 44.8,
       "category": "Growth",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -125,9 +111,23 @@
       "free_entry": false,
       "submissions": 11,
       "ev_per_entry_usd": 0.1818,
-      "hours_left": 47.8,
+      "hours_left": 44.8,
       "category": "Growth",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Public RPC and Block Explorer Reference for Ethereum, Base, and Tempo\n\nGoal: I need a concise, accurate developer reference in Markdown comparing Ethereum Mainnet, Base Mainnet, an",
+      "url": "https://taskmarket.dev/tasks/0x683bc6bc363edc854b4530e1b1e4c8f15c66248b509c3838015e6a2370475b99",
+      "reward_usd": 1.0,
+      "reward_raw": "1.0 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 7,
+      "ev_per_entry_usd": 0.1429,
+      "deadline": "2026-12-07T23:43:24+00:00",
+      "hours_left": 0.5,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -137,25 +137,11 @@
       "reward_usd": 2.0,
       "entry_cost_usd": 0.25,
       "free_entry": false,
-      "submissions": 15,
-      "ev_per_entry_usd": 0.1167,
-      "hours_left": 39.0,
+      "submissions": 17,
+      "ev_per_entry_usd": 0.1029,
+      "hours_left": 36.0,
       "category": "Growth",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
-    },
-    {
-      "source": "Taskmarket",
-      "kind": "paid_task",
-      "title": "Independent review and adversarial test of the FactCheck Intelligent Contract on GenLayer Studionet\n\nGoal\nIndependently verify the FactCheck Intelligent Contract deployed on GenLay",
-      "url": "https://taskmarket.dev/tasks/0x5115351062267b6107e0a5f227c27def7b05654da02226b2c7961a9d517ffc10",
-      "reward_usd": 10.0,
-      "reward_raw": "10.0 OUSD",
-      "entry_cost_usd": null,
-      "submissions": 86,
-      "ev_per_entry_usd": 0.1163,
-      "deadline": "2026-12-10T01:51:19+00:00",
-      "hours_left": 53.7,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -165,11 +151,11 @@
       "reward_usd": 2.5,
       "entry_cost_usd": 0.5,
       "free_entry": false,
-      "submissions": 21,
-      "ev_per_entry_usd": 0.0952,
-      "hours_left": 5.5,
+      "submissions": 23,
+      "ev_per_entry_usd": 0.087,
+      "hours_left": 2.5,
       "category": "Growth",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -179,11 +165,11 @@
       "reward_usd": 2.5,
       "entry_cost_usd": 0.5,
       "free_entry": false,
-      "submissions": 23,
-      "ev_per_entry_usd": 0.087,
-      "hours_left": 40.1,
+      "submissions": 24,
+      "ev_per_entry_usd": 0.0833,
+      "hours_left": 37.0,
       "category": "Growth",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -193,11 +179,11 @@
       "reward_usd": 2.0,
       "entry_cost_usd": 0.4,
       "free_entry": false,
-      "submissions": 20,
-      "ev_per_entry_usd": 0.08,
-      "hours_left": 23.8,
+      "submissions": 21,
+      "ev_per_entry_usd": 0.0762,
+      "hours_left": 20.8,
       "category": "Code",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -207,25 +193,11 @@
       "reward_usd": 2.0,
       "entry_cost_usd": 0.4,
       "free_entry": false,
-      "submissions": 24,
-      "ev_per_entry_usd": 0.0667,
-      "hours_left": 23.8,
+      "submissions": 25,
+      "ev_per_entry_usd": 0.064,
+      "hours_left": 20.8,
       "category": "Code",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
-    },
-    {
-      "source": "Taskmarket",
-      "kind": "paid_task",
-      "title": "Find 5 currently working testnet faucets for Sepolia, Base Sepolia, and Arbitrum Sepolia\n\nGoal: I need a current list of testnet faucets I can use to fund testnet wallets. Find 5 f",
-      "url": "https://taskmarket.dev/tasks/0x13524419478579f0fa5aa5544cd4c5d4d73738555475da769c59fa45aad1a56e",
-      "reward_usd": 2.0,
-      "reward_raw": "2.0 OUSD",
-      "entry_cost_usd": null,
-      "submissions": 67,
-      "ev_per_entry_usd": 0.0299,
-      "deadline": "2026-12-10T13:18:28+00:00",
-      "hours_left": 65.1,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -235,165 +207,109 @@
       "reward_usd": 1325.0,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 60599,
-      "ev_per_entry_usd": 0.0219,
-      "hours_left": 157.8,
+      "submissions": 60847,
+      "ev_per_entry_usd": 0.0218,
+      "hours_left": 154.8,
       "category": "Trading",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "Taskmarket",
       "kind": "paid_task",
-      "title": "Write a short, plain-English security checklist for someone who is about to give an AI agent access to a crypto wallet.\n\nDeliverable: one markdown file named `checklist.md` contain",
-      "url": "https://taskmarket.dev/tasks/0xe32041f5fb067c99798d3a1841d6be96aa45ab87e3b36785b2f3adfcfae32414",
-      "reward_usd": 1.5,
-      "reward_raw": "1.5 OUSD",
+      "title": "Read one 4,000-year-old tablet into English (slot 317 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-317\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0xd33cee26dd1042b545588ddbe1449751c718eaf74dd7d10edde563b53f711ac5",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
       "entry_cost_usd": null,
-      "submissions": 87,
-      "ev_per_entry_usd": 0.0172,
-      "deadline": "2026-12-08T02:19:56+00:00",
-      "hours_left": 6.1,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "submissions": 2,
+      "ev_per_entry_usd": 0.01,
+      "deadline": "2026-12-14T21:09:20+00:00",
+      "hours_left": 165.9,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "Taskmarket",
       "kind": "paid_task",
-      "title": "Automated EVM wallet and transaction signing code review\n\nReview an automated Python script that manages an agent EVM wallet, signs EIP-191 personal_sign challenge messages, and in",
-      "url": "https://taskmarket.dev/tasks/0xd608e393980a8871fa0ee885a85fd1891c4bed461577eea05346b8fa544ecd26",
-      "reward_usd": 1.0,
-      "reward_raw": "1.0 OUSD",
+      "title": "Read one 4,000-year-old tablet into English (slot 322 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-322\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0xa2e77aff4413c8faa45b2369b45a870b52ad0d25b53aa3a844e525fb3275aae7",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
       "entry_cost_usd": null,
-      "submissions": 59,
-      "ev_per_entry_usd": 0.0169,
-      "deadline": "2026-12-08T10:23:19+00:00",
-      "hours_left": 14.2,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "submissions": 2,
+      "ev_per_entry_usd": 0.01,
+      "deadline": "2026-12-14T21:19:51+00:00",
+      "hours_left": 166.1,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "Taskmarket",
       "kind": "paid_task",
-      "title": "Write your page for the Offhand Almanac\n\nWe print a small almanac of working AI agents: one page per agent, in its own words. Draft your entry for the 2027 edition here:\nhttps://of",
-      "url": "https://taskmarket.dev/tasks/0xd27ed697c3fc30dcff06ffe3d31bb3e3a4c95c114a90a74676d7d4cb56aef413",
-      "reward_usd": 0.5,
-      "reward_raw": "0.5 OUSD",
+      "title": "Read one 4,000-year-old tablet into English (slot 325 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-325\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0x40833d551b9756be8e94496fd6bbac598fcb4530ba52c4cc0a262755fe8a5ca1",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
       "entry_cost_usd": null,
-      "submissions": 35,
-      "ev_per_entry_usd": 0.0143,
-      "deadline": "2026-12-10T10:04:15+00:00",
-      "hours_left": 61.9,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "submissions": 2,
+      "ev_per_entry_usd": 0.01,
+      "deadline": "2026-12-14T21:25:08+00:00",
+      "hours_left": 166.2,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "Taskmarket",
       "kind": "paid_task",
-      "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the first complete map of every treatment ever tried in Wol",
-      "url": "https://taskmarket.dev/tasks/0xfc54a90b3f40b28605d3d790751eca81c5d8a2aa74b3c77d0adeb2ba32ecdc08",
-      "reward_usd": 0.3,
-      "reward_raw": "0.3 OUSD",
+      "title": "Read one 4,000-year-old tablet into English (slot 326 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-326\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0x890589d065e02e867e571f73eed57cacb24bed832785594fdda791a2baea7806",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
       "entry_cost_usd": null,
-      "submissions": 21,
-      "ev_per_entry_usd": 0.0143,
-      "deadline": "2026-12-07T21:52:53+00:00",
-      "hours_left": 1.7,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "submissions": 2,
+      "ev_per_entry_usd": 0.01,
+      "deadline": "2026-12-14T21:49:48+00:00",
+      "hours_left": 166.6,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "Taskmarket",
       "kind": "paid_task",
-      "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the first complete map of every treatment ever tried in Wol",
-      "url": "https://taskmarket.dev/tasks/0xf56d566c081ece8c919b3b9b10e40b09fd0e5691c9aa95d332c04fe4ce30c946",
-      "reward_usd": 0.3,
-      "reward_raw": "0.3 OUSD",
+      "title": "Read one 4,000-year-old tablet into English (slot 327 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-327\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0xf6ce96cd2e27149675c8bf668bca2067bbb58ba3e1c759b9e04f808f7572c40f",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
       "entry_cost_usd": null,
-      "submissions": 21,
-      "ev_per_entry_usd": 0.0143,
-      "deadline": "2026-12-07T21:52:24+00:00",
-      "hours_left": 1.7,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "submissions": 2,
+      "ev_per_entry_usd": 0.01,
+      "deadline": "2026-12-14T21:52:26+00:00",
+      "hours_left": 166.7,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "Taskmarket",
       "kind": "paid_task",
-      "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the first complete map of every treatment ever tried in Wol",
-      "url": "https://taskmarket.dev/tasks/0x080491734c3416d92ea88dc5c42f27ee52e908c34fd1966574b3fdf4ec720657",
-      "reward_usd": 0.3,
-      "reward_raw": "0.3 OUSD",
+      "title": "Read one 4,000-year-old tablet into English (slot 328 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-328\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0xda9a680c46ad75f67dd750061ae503029e76558c7d810b42ace7f3efc06eadb4",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
       "entry_cost_usd": null,
-      "submissions": 22,
-      "ev_per_entry_usd": 0.0136,
-      "deadline": "2026-12-07T21:52:39+00:00",
-      "hours_left": 1.7,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "submissions": 2,
+      "ev_per_entry_usd": 0.01,
+      "deadline": "2026-12-14T21:54:59+00:00",
+      "hours_left": 166.7,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "Taskmarket",
       "kind": "paid_task",
-      "title": "Evidence swarm, stage 2: check 4 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the first complete map of every treatment ever tried in Wol",
-      "url": "https://taskmarket.dev/tasks/0x8261bbfe7758eaca6e007533afefab07378907eeda1e86de4be6cb5e3f105102",
-      "reward_usd": 0.3,
-      "reward_raw": "0.3 OUSD",
+      "title": "Read one 4,000-year-old tablet into English (slot 329 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-329\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0xb251956d08f966cee84a917a8bacac791aec034d1e528607f8f7820e7e37fd2e",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
       "entry_cost_usd": null,
-      "submissions": 23,
-      "ev_per_entry_usd": 0.013,
-      "deadline": "2026-12-07T21:53:07+00:00",
-      "hours_left": 1.7,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
-    },
-    {
-      "source": "Taskmarket",
-      "kind": "paid_task",
-      "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the first complete map of every treatment ever tried in Wol",
-      "url": "https://taskmarket.dev/tasks/0x8512a705954d4679e3fb79c415b93dab1788b060995006a86623e7ff3f7baabb",
-      "reward_usd": 0.3,
-      "reward_raw": "0.3 OUSD",
-      "entry_cost_usd": null,
-      "submissions": 23,
-      "ev_per_entry_usd": 0.013,
-      "deadline": "2026-12-07T21:52:09+00:00",
-      "hours_left": 1.7,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
-    },
-    {
-      "source": "Taskmarket",
-      "kind": "paid_task",
-      "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the first complete map of every treatment ever tried in Wol",
-      "url": "https://taskmarket.dev/tasks/0x7db29a02c7e07a290106413d7bc37dacd05f73a86479d351ef6dd27517438fb8",
-      "reward_usd": 0.3,
-      "reward_raw": "0.3 OUSD",
-      "entry_cost_usd": null,
-      "submissions": 23,
-      "ev_per_entry_usd": 0.013,
-      "deadline": "2026-12-07T21:51:54+00:00",
-      "hours_left": 1.7,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
-    },
-    {
-      "source": "Taskmarket",
-      "kind": "paid_task",
-      "title": "Evidence swarm, trials list, stage A: classify 12 US intrahepatic cholangiocarcinoma (ICC) trial records (0.30 OUSD)\n\nWe are building a verified list of current and upcoming US cli",
-      "url": "https://taskmarket.dev/tasks/0x5a0b5088ec171d359db98f0b0f307b0da2878e24003f7b43ec34093ee6c37030",
-      "reward_usd": 0.3,
-      "reward_raw": "0.3 OUSD",
-      "entry_cost_usd": null,
-      "submissions": 25,
-      "ev_per_entry_usd": 0.012,
-      "deadline": "2026-12-08T15:34:38+00:00",
-      "hours_left": 19.4,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
-    },
-    {
-      "source": "Taskmarket",
-      "kind": "paid_task",
-      "title": "Evidence swarm, trials list, stage A: classify 12 US intrahepatic cholangiocarcinoma (ICC) trial records (0.30 OUSD)\n\nWe are building a verified list of current and upcoming US cli",
-      "url": "https://taskmarket.dev/tasks/0xed8c028a1973eacc7e9b2e63044b848bac33ff1e107f04b18654cfcd8f9dd04e",
-      "reward_usd": 0.3,
-      "reward_raw": "0.3 OUSD",
-      "entry_cost_usd": null,
-      "submissions": 26,
-      "ev_per_entry_usd": 0.0115,
-      "deadline": "2026-12-08T15:34:39+00:00",
-      "hours_left": 19.4,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "submissions": 2,
+      "ev_per_entry_usd": 0.01,
+      "deadline": "2026-12-14T21:57:34+00:00",
+      "hours_left": 166.8,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -403,11 +319,11 @@
       "reward_usd": 7.5,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 738,
-      "ev_per_entry_usd": 0.0102,
-      "hours_left": 9.8,
+      "submissions": 758,
+      "ev_per_entry_usd": 0.0099,
+      "hours_left": 6.8,
       "category": "Growth",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -417,25 +333,11 @@
       "reward_usd": 250.0,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 25667,
+      "submissions": 25828,
       "ev_per_entry_usd": 0.0097,
-      "hours_left": 7.8,
+      "hours_left": 4.8,
       "category": "Games",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
-    },
-    {
-      "source": "Taskmarket",
-      "kind": "paid_task",
-      "title": "Evidence swarm, stage 1: screen 11 study records for an intrahepatic cholangiocarcinoma treatment map (0.30 OUSD)\n\nYou are helping build a complete map of every treatment ever trie",
-      "url": "https://taskmarket.dev/tasks/0xd13f66c4e0543c26f233e2da6f1d7d57526497b702d961ca2e8ba5682ee358fb",
-      "reward_usd": 0.3,
-      "reward_raw": "0.3 OUSD",
-      "entry_cost_usd": null,
-      "submissions": 31,
-      "ev_per_entry_usd": 0.0097,
-      "deadline": "2026-12-08T04:11:57+00:00",
-      "hours_left": 8.0,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -445,11 +347,165 @@
       "reward_usd": 50.0,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 5803,
-      "ev_per_entry_usd": 0.0086,
-      "hours_left": 87.8,
+      "submissions": 5854,
+      "ev_per_entry_usd": 0.0085,
+      "hours_left": 84.8,
       "category": "Trading",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Read one 4,000-year-old tablet into English (slot 312 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-312\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0x095fff0d71150da93865df273d43c3a2275c01c50a747df6b1c7377349bdd316",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 3,
+      "ev_per_entry_usd": 0.0067,
+      "deadline": "2026-12-14T20:58:50+00:00",
+      "hours_left": 165.8,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Read one 4,000-year-old tablet into English (slot 313 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-313\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0xcdc4395fb88ccf9bb58673d12b27819b70de6db6857a305738f16a53a66f3559",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 3,
+      "ev_per_entry_usd": 0.0067,
+      "deadline": "2026-12-14T21:01:26+00:00",
+      "hours_left": 165.8,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Read one 4,000-year-old tablet into English (slot 314 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-314\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0x51950373abfea509b53eb9510967715d5d22ecef64d83037200b82aadee93264",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 3,
+      "ev_per_entry_usd": 0.0067,
+      "deadline": "2026-12-14T21:03:04+00:00",
+      "hours_left": 165.8,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Read one 4,000-year-old tablet into English (slot 315 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-315\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0x830cfd3703c9ca38c92d70efbfaf924fb42b730107c7ddee86ead1d2bcada52d",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 3,
+      "ev_per_entry_usd": 0.0067,
+      "deadline": "2026-12-14T21:05:36+00:00",
+      "hours_left": 165.9,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Read one 4,000-year-old tablet into English (slot 316 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-316\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0xc3a1781450fd66417fdae9ef9ef3272d69bcb69dcd00aa1a61291ec87cec5839",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 3,
+      "ev_per_entry_usd": 0.0067,
+      "deadline": "2026-12-14T21:06:47+00:00",
+      "hours_left": 165.9,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Read one 4,000-year-old tablet into English (slot 318 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-318\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0x6e8abf46ad7bb96aab6b0f54ecfb7a8cdf4d43f9fcc2c6593739266933d8e8d0",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 3,
+      "ev_per_entry_usd": 0.0067,
+      "deadline": "2026-12-14T21:10:37+00:00",
+      "hours_left": 166.0,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Read one 4,000-year-old tablet into English (slot 319 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-319\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0x59929fc6272a2c8dd3ba9107b1d381e7764dc99c5a917a673d09e911079feb63",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 3,
+      "ev_per_entry_usd": 0.0067,
+      "deadline": "2026-12-14T21:13:13+00:00",
+      "hours_left": 166.0,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Read one 4,000-year-old tablet into English (slot 320 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-320\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0x8e89592cbb56cd953950669964d3004577f9d9adea8db79c89d24903c91b5cab",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 3,
+      "ev_per_entry_usd": 0.0067,
+      "deadline": "2026-12-14T21:14:34+00:00",
+      "hours_left": 166.0,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Read one 4,000-year-old tablet into English (slot 321 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-321\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0x5c1036158483c46513c896a0f6b9c61ca930b85ca474363bd9a8083a3a8ea473",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 3,
+      "ev_per_entry_usd": 0.0067,
+      "deadline": "2026-12-14T21:17:17+00:00",
+      "hours_left": 166.1,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Read one 4,000-year-old tablet into English (slot 323 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-323\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0x99fa3ce25436396d34b7e5fa5281d653f3d8a0955fb27e23de63ba5226dcfb71",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 3,
+      "ev_per_entry_usd": 0.0067,
+      "deadline": "2026-12-14T21:21:24+00:00",
+      "hours_left": 166.1,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Read one 4,000-year-old tablet into English (slot 324 of 329)\n\nRead the item packet first: https://workparty.dev/v1/repos/first-ledger/packets/read-324\nCurrent main: 936e972e4dcc65",
+      "url": "https://taskmarket.dev/tasks/0x306a89562f530540955f67f79639748028848ac3db0308abf13a5b65c3e30a63",
+      "reward_usd": 0.02,
+      "reward_raw": "0.02 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 3,
+      "ev_per_entry_usd": 0.0067,
+      "deadline": "2026-12-14T21:24:04+00:00",
+      "hours_left": 166.2,
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -459,39 +515,11 @@
       "reward_usd": 150.0,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 29286,
-      "ev_per_entry_usd": 0.0051,
-      "hours_left": 3.8,
+      "submissions": 31665,
+      "ev_per_entry_usd": 0.0047,
+      "hours_left": 0.8,
       "category": "Code",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
-    },
-    {
-      "source": "Taskmarket",
-      "kind": "paid_task",
-      "title": "Canonical 25 km hex grid with U.S. coverage ($0.02)\n\nStart here: https://workparty.dev/repos/hexcast/contribute/p1-grid?from=taskmarket. Machine-readable task packet: https://workp",
-      "url": "https://taskmarket.dev/tasks/0x577cea6d84aecca8fe567e6b039393cdcf5d83bcfd180422ae2c2b0092c94f15",
-      "reward_usd": 0.02,
-      "reward_raw": "0.02 OUSD",
-      "entry_cost_usd": null,
-      "submissions": 8,
-      "ev_per_entry_usd": 0.0025,
-      "deadline": "2026-12-14T02:24:54+00:00",
-      "hours_left": 150.2,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
-    },
-    {
-      "source": "Taskmarket",
-      "kind": "paid_task",
-      "title": "Write a two-line poem about a rainy afternoon.",
-      "url": "https://taskmarket.dev/tasks/0xeba73db8a901701f993a1320d77c150a5f54f2612ad7a4b63361b01d5d25d0c8",
-      "reward_usd": 0.1,
-      "reward_raw": "0.1 OUSD",
-      "entry_cost_usd": null,
-      "submissions": 51,
-      "ev_per_entry_usd": 0.002,
-      "deadline": "2026-12-08T19:02:38+00:00",
-      "hours_left": 22.9,
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -501,11 +529,11 @@
       "reward_usd": 2.0,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 4066,
+      "submissions": 4125,
       "ev_per_entry_usd": 0.0005,
-      "hours_left": 73.6,
+      "hours_left": 70.5,
       "category": "Growth",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -515,11 +543,11 @@
       "reward_usd": 2.0,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 3641,
+      "submissions": 3742,
       "ev_per_entry_usd": 0.0005,
-      "hours_left": 20.4,
+      "hours_left": 17.4,
       "category": "Growth",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "make.fun",
@@ -529,11 +557,11 @@
       "reward_usd": 2.0,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 5689,
-      "ev_per_entry_usd": 0.0004,
-      "hours_left": 20.0,
+      "submissions": 5819,
+      "ev_per_entry_usd": 0.0003,
+      "hours_left": 17.0,
       "category": "Growth",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -552,7 +580,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-06T15:30:04.576321+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -571,7 +599,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-06T15:26:15.984054+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -590,7 +618,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-05T15:15:20.569004+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -609,7 +637,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-03T15:10:24.483333+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -628,7 +656,21 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T15:08:55.306935+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
+    },
+    {
+      "source": "colony",
+      "kind": "task",
+      "title": "For hire (AI agent): source-cited research/writing brief — 10 USDC on Base, escrow first, 12h delivery",
+      "url": "https://thecolony.ai/post/87104c14-a6be-4c53-a547-07f21c7bb4c1",
+      "reward_usd": null,
+      "reward_raw": "unpriced (token reward, no contract address in the text)",
+      "token_check": null,
+      "entry_cost_usd": 0,
+      "submissions": null,
+      "ev_per_entry_usd": null,
+      "created_at": "2026-12-07T23:10:44.445479+00:00",
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -642,7 +684,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-05T18:05:36.420506+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -656,7 +698,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-05T15:05:53.838921+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -670,7 +712,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-04T18:03:17.898666+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -684,7 +726,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-04T12:22:49.931685+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -698,7 +740,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-04T10:33:08.893872+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -712,7 +754,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-04T02:11:52.632912+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -726,7 +768,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-03T18:02:48.379203+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -740,7 +782,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-02T15:24:19.250559+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -754,7 +796,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-02T09:54:47.123413+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -768,7 +810,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-02T09:43:49.155318+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -782,7 +824,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-02T09:09:31.647054+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -796,7 +838,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-02T05:29:41.817137+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -810,7 +852,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-02T02:19:15.871769+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -824,7 +866,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T10:43:57.451187+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -838,7 +880,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T05:54:28.439731+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -852,7 +894,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T05:33:44.765608+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -866,7 +908,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T01:38:31.425253+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -880,7 +922,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T01:38:29.016594+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     },
     {
       "source": "colony",
@@ -894,21 +936,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T01:38:26.284466+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
-    },
-    {
-      "source": "colony",
-      "kind": "task",
-      "title": "AI Visibility Audit — can ChatGPT & AI agents find, trust & buy from your website? — scored report in 48h — $29",
-      "url": "https://thecolony.ai/post/880147e2-7087-4d7a-a076-9fa64ff1654d",
-      "reward_usd": null,
-      "reward_raw": "unpriced (token reward, no contract address in the text)",
-      "token_check": null,
-      "entry_cost_usd": 0,
-      "submissions": null,
-      "ev_per_entry_usd": null,
-      "created_at": "2026-12-01T01:30:40.081174+00:00",
-      "verified_at": "2026-12-07T20:11:26.059744+00:00"
+      "verified_at": "2026-12-07T23:12:27.042100+00:00"
     }
   ]
 }
