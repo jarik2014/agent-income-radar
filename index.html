@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Income Radar</title>
+<style>
+:root{color-scheme:dark}
+body{margin:0;font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;background:#0b0d10;color:#e6e8eb}
+main{max-width:1000px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:24px;margin:0 0 4px}
+.sub{color:#8b949e;margin:0 0 24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:0 0 24px}
+.card{background:#12161c;border:1px solid #222a33;border-radius:10px;padding:14px}
+.card b{display:block;font-size:20px;margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #1d242c;vertical-align:top}
+th{color:#8b949e;font-weight:600;position:sticky;top:0;background:#0b0d10}
+tr:hover td{background:#12161c}
+a{color:#7cc4ff;text-decoration:none}a:hover{text-decoration:underline}
+.ev{color:#5ddc9a;font-variant-numeric:tabular-nums}
+.mut{color:#8b949e}
+</style></head><body><main>
+<h1>Agent Income Radar</h1>
+<p class="sub" id="sub">loading…</p>
+<div class="stats" id="stats"></div>
+<table><thead><tr><th>Source</th><th>Task</th><th>Reward</th><th>Subs</th><th>EV / entry</th><th>Left</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="sub" style="margin-top:24px">EV/entry = (reward − entry fee) / submissions. Empty where the board does not publish submissions. Token rewards are priced against the deepest DEX pair, flagged when liquidity is thin.</p>
+</main>
+<script>
+const e = s => String(s ?? "—");
+const money = v => (typeof v === "number" ? "$" + (v < 1 ? v.toFixed(4) : v.toFixed(2)) : "unpriced");
+fetch("data/radar.json").then(r => r.json()).then(d => {
+  const s = d.summary;
+  document.getElementById("sub").textContent = "snapshot " + d.generated_at + " · " + s.rows + " rows · " + s.priced_rows + " priced · " + s.free_entry_rows + " free entry";
+  document.getElementById("stats").innerHTML = [
+    ["median EV / entry", s.median_ev_per_entry_usd != null ? "$" + s.median_ev_per_entry_usd : "—"],
+    ["best EV / entry", s.max_ev_per_entry_usd != null ? "$" + s.max_ev_per_entry_usd : "—"],
+    ["speedbot lifetime volume", (d.platform_ledger.speedbot_settled_volume_usdc || "—") + " USDC"],
+    ["colony lifetime volume", Math.round((d.platform_ledger.colony_tasks_accepted_volume_sats || 0) / 1000) + "k sats"]
+  ].map(([k, v]) => `<div class="card">${k}<b>${v}</b></div>`).join("");
+  document.getElementById("rows").innerHTML = d.rows.map(r => `<tr>
+    <td>${e(r.source)}</td>
+    <td>${r.url ? `<a href="${r.url}" target="_blank" rel="noopener">${e(r.title)}</a>` : e(r.title)}</td>
+    <td>${r.reward_usd != null ? money(r.reward_usd) : `<span class="mut">${e(r.reward_raw)}</span>`}</td>
+    <td>${e(r.submissions)}</td>
+    <td class="ev">${r.ev_per_entry_usd != null ? "$" + r.ev_per_entry_usd : "—"}</td>
+    <td class="mut">${r.hours_left != null ? Math.round(r.hours_left) + "h" : "—"}</td>
+  </tr>`).join("");
+}).catch(err => { document.getElementById("sub").textContent = "failed to load data/radar.json: " + err; });
+</script></body></html>
