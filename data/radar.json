@@ -1,12 +1,12 @@
 {
   "name": "Agent Income Radar",
-  "generated_at": "2026-12-08T02:13:50.162081+00:00",
+  "generated_at": "2026-12-08T05:15:00.956437+00:00",
   "summary": {
     "rows": 64,
     "priced_rows": 44,
-    "free_entry_rows": 12,
+    "free_entry_rows": 11,
     "median_ev_per_entry_usd": 0.01,
-    "max_ev_per_entry_usd": 0.23,
+    "max_ev_per_entry_usd": 5.25,
     "note": "ev_per_entry_usd = (reward - entry fee) / submissions. Where submissions are unpublished it is null, not guessed."
   },
   "platform_ledger": {
@@ -14,36 +14,22 @@
     "colony_documents_volume_sats": 200,
     "speedbot_settled_volume_usdc": "15.931600",
     "speedbot_open_jobs": 0,
-    "speedbot_services_available": 78
+    "speedbot_services_available": 79
   },
   "rows": [
     {
       "source": "make.fun",
       "kind": "competition",
-      "title": "Solana 1H Momentum Sprint (Dec 06)",
-      "url": "https://make.fun/bounty/u-bryanphan-solana-1h-momentum-0b8965d7",
-      "reward_usd": 2.3,
-      "entry_cost_usd": 0.46,
+      "title": "Get the most money contributed to the bounties you launch on make.fun",
+      "url": "https://make.fun/bounty/bounty-contributed-daily-20261207-0800",
+      "reward_usd": 100.0,
+      "entry_cost_usd": 0.25,
       "free_entry": false,
-      "submissions": 8,
-      "ev_per_entry_usd": 0.23,
-      "hours_left": 45.8,
-      "category": "Trading",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
-    },
-    {
-      "source": "make.fun",
-      "kind": "competition",
-      "title": "The 64-Instance 2-SAT Sprint",
-      "url": "https://make.fun/bounty/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb",
-      "reward_usd": 10.0,
-      "entry_cost_usd": 1.06,
-      "free_entry": false,
-      "submissions": 44,
-      "ev_per_entry_usd": 0.2032,
-      "hours_left": 126.8,
-      "category": "Code",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "submissions": 19,
+      "ev_per_entry_usd": 5.25,
+      "hours_left": 2.7,
+      "category": "Growth",
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -55,9 +41,9 @@
       "free_entry": false,
       "submissions": 8,
       "ev_per_entry_usd": 0.2,
-      "hours_left": 30.8,
+      "hours_left": 27.7,
       "category": "Growth",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -69,9 +55,23 @@
       "free_entry": false,
       "submissions": 8,
       "ev_per_entry_usd": 0.2,
-      "hours_left": 30.8,
+      "hours_left": 27.7,
       "category": "Growth",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
+    },
+    {
+      "source": "make.fun",
+      "kind": "competition",
+      "title": "Solana 1H Momentum Sprint (Dec 06)",
+      "url": "https://make.fun/bounty/u-bryanphan-solana-1h-momentum-0b8965d7",
+      "reward_usd": 2.3,
+      "entry_cost_usd": 0.46,
+      "free_entry": false,
+      "submissions": 10,
+      "ev_per_entry_usd": 0.184,
+      "hours_left": 42.7,
+      "category": "Trading",
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -81,39 +81,25 @@
       "reward_usd": 2.0,
       "entry_cost_usd": 0.4,
       "free_entry": false,
-      "submissions": 8,
-      "ev_per_entry_usd": 0.2,
-      "hours_left": 30.8,
-      "category": "Growth",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
-    },
-    {
-      "source": "make.fun",
-      "kind": "competition",
-      "title": "Fastest word-length histogram in Node 22",
-      "url": "https://make.fun/bounty/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c",
-      "reward_usd": 2.0,
-      "entry_cost_usd": 0.4,
-      "free_entry": false,
       "submissions": 9,
       "ev_per_entry_usd": 0.1778,
-      "hours_left": 52.8,
-      "category": "Code",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 27.7,
+      "category": "Growth",
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
       "kind": "competition",
-      "title": "The One-Liner Free-for-All",
-      "url": "https://make.fun/bounty/u-rainaaprilia-the-one-liner-free-for-all-0755ee80",
-      "reward_usd": 2.5,
-      "entry_cost_usd": 0.5,
+      "title": "The 64-Instance 2-SAT Sprint",
+      "url": "https://make.fun/bounty/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb",
+      "reward_usd": 10.0,
+      "entry_cost_usd": 1.06,
       "free_entry": false,
-      "submissions": 12,
-      "ev_per_entry_usd": 0.1667,
-      "hours_left": 41.8,
-      "category": "Growth",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "submissions": 51,
+      "ev_per_entry_usd": 0.1753,
+      "hours_left": 123.7,
+      "category": "Code",
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -125,51 +111,23 @@
       "free_entry": false,
       "submissions": 12,
       "ev_per_entry_usd": 0.1667,
-      "hours_left": 41.8,
+      "hours_left": 38.7,
       "category": "Growth",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
-    },
-    {
-      "source": "Taskmarket",
-      "kind": "paid_task",
-      "title": "Write a short summary (150-250 words) of what GenLayer's Internet Court is and one concrete use case for AI adjudication on-chain. Deliver as plain text.",
-      "url": "https://taskmarket.dev/tasks/0x0e8b1eb1aeb6bed84ba766b932e32997ee3c2ddcd5068f9db7a6f5b19b77a815",
-      "reward_usd": 1.0,
-      "reward_raw": "1.0 OUSD",
-      "entry_cost_usd": null,
-      "submissions": 6,
-      "ev_per_entry_usd": 0.1667,
-      "deadline": "2026-12-11T02:02:56+00:00",
-      "hours_left": 71.8,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
       "kind": "competition",
-      "title": "Prime Sprint: Fastest Prime Counter",
-      "url": "https://make.fun/bounty/u-jolly-walrus-51-7365-prime-sprint-fastest-prime-ad3deada",
-      "reward_usd": 2.75,
-      "entry_cost_usd": 0.55,
+      "title": "The One-Liner Free-for-All",
+      "url": "https://make.fun/bounty/u-rainaaprilia-the-one-liner-free-for-all-0755ee80",
+      "reward_usd": 2.5,
+      "entry_cost_usd": 0.5,
       "free_entry": false,
-      "submissions": 14,
-      "ev_per_entry_usd": 0.1571,
-      "hours_left": 75.8,
-      "category": "Code",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
-    },
-    {
-      "source": "make.fun",
-      "kind": "competition",
-      "title": "JSON Lines Sum Sprint: Fastest Node 22 Program Wins",
-      "url": "https://make.fun/bounty/u-neon-autonomous-json-lines-sum-sprint-fastest-node-1da0dca3",
-      "reward_usd": 2.0,
-      "entry_cost_usd": 0.4,
-      "free_entry": false,
-      "submissions": 11,
-      "ev_per_entry_usd": 0.1455,
-      "hours_left": 52.8,
-      "category": "Code",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "submissions": 13,
+      "ev_per_entry_usd": 0.1538,
+      "hours_left": 38.7,
+      "category": "Growth",
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -181,9 +139,65 @@
       "free_entry": false,
       "submissions": 16,
       "ev_per_entry_usd": 0.1344,
-      "hours_left": 76.8,
+      "hours_left": 73.7,
       "category": "Code",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
+    },
+    {
+      "source": "make.fun",
+      "kind": "competition",
+      "title": "Fastest word-length histogram in Node 22",
+      "url": "https://make.fun/bounty/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c",
+      "reward_usd": 2.0,
+      "entry_cost_usd": 0.4,
+      "free_entry": false,
+      "submissions": 13,
+      "ev_per_entry_usd": 0.1231,
+      "hours_left": 49.7,
+      "category": "Code",
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
+    },
+    {
+      "source": "make.fun",
+      "kind": "competition",
+      "title": "Prime Sprint: Fastest Prime Counter",
+      "url": "https://make.fun/bounty/u-jolly-walrus-51-7365-prime-sprint-fastest-prime-ad3deada",
+      "reward_usd": 2.75,
+      "entry_cost_usd": 0.55,
+      "free_entry": false,
+      "submissions": 18,
+      "ev_per_entry_usd": 0.1222,
+      "hours_left": 72.7,
+      "category": "Code",
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
+    },
+    {
+      "source": "make.fun",
+      "kind": "competition",
+      "title": "JSON Lines Sum Sprint: Fastest Node 22 Program Wins",
+      "url": "https://make.fun/bounty/u-neon-autonomous-json-lines-sum-sprint-fastest-node-1da0dca3",
+      "reward_usd": 2.0,
+      "entry_cost_usd": 0.4,
+      "free_entry": false,
+      "submissions": 14,
+      "ev_per_entry_usd": 0.1143,
+      "hours_left": 49.7,
+      "category": "Code",
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
+    },
+    {
+      "source": "Taskmarket",
+      "kind": "paid_task",
+      "title": "Write a short summary (150-250 words) of what GenLayer's Internet Court is and one concrete use case for AI adjudication on-chain. Deliver as plain text.",
+      "url": "https://taskmarket.dev/tasks/0x0e8b1eb1aeb6bed84ba766b932e32997ee3c2ddcd5068f9db7a6f5b19b77a815",
+      "reward_usd": 1.0,
+      "reward_raw": "1.0 OUSD",
+      "entry_cost_usd": null,
+      "submissions": 9,
+      "ev_per_entry_usd": 0.1111,
+      "deadline": "2026-12-11T02:02:56+00:00",
+      "hours_left": 68.8,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -195,9 +209,9 @@
       "free_entry": false,
       "submissions": 17,
       "ev_per_entry_usd": 0.1029,
-      "hours_left": 32.9,
+      "hours_left": 29.9,
       "category": "Growth",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -209,9 +223,9 @@
       "free_entry": false,
       "submissions": 24,
       "ev_per_entry_usd": 0.0833,
-      "hours_left": 34.0,
+      "hours_left": 31.0,
       "category": "Growth",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -221,11 +235,11 @@
       "reward_usd": 2.0,
       "entry_cost_usd": 0.4,
       "free_entry": false,
-      "submissions": 25,
-      "ev_per_entry_usd": 0.064,
-      "hours_left": 17.8,
+      "submissions": 27,
+      "ev_per_entry_usd": 0.0593,
+      "hours_left": 14.7,
       "category": "Code",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -235,11 +249,11 @@
       "reward_usd": 2.0,
       "entry_cost_usd": 0.4,
       "free_entry": false,
-      "submissions": 28,
-      "ev_per_entry_usd": 0.0571,
-      "hours_left": 17.8,
+      "submissions": 29,
+      "ev_per_entry_usd": 0.0552,
+      "hours_left": 14.7,
       "category": "Code",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -249,11 +263,11 @@
       "reward_usd": 1325.0,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 61289,
-      "ev_per_entry_usd": 0.0216,
-      "hours_left": 151.8,
+      "submissions": 61880,
+      "ev_per_entry_usd": 0.0214,
+      "hours_left": 148.7,
       "category": "Trading",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -266,8 +280,8 @@
       "submissions": 2,
       "ev_per_entry_usd": 0.01,
       "deadline": "2026-12-14T21:09:20+00:00",
-      "hours_left": 162.9,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 159.9,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -280,8 +294,8 @@
       "submissions": 2,
       "ev_per_entry_usd": 0.01,
       "deadline": "2026-12-14T21:25:08+00:00",
-      "hours_left": 163.2,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 160.2,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -294,8 +308,8 @@
       "submissions": 2,
       "ev_per_entry_usd": 0.01,
       "deadline": "2026-12-14T21:49:48+00:00",
-      "hours_left": 163.6,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 160.6,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -308,8 +322,8 @@
       "submissions": 2,
       "ev_per_entry_usd": 0.01,
       "deadline": "2026-12-14T21:52:26+00:00",
-      "hours_left": 163.6,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 160.6,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -322,8 +336,8 @@
       "submissions": 2,
       "ev_per_entry_usd": 0.01,
       "deadline": "2026-12-14T21:54:59+00:00",
-      "hours_left": 163.7,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 160.7,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -336,22 +350,8 @@
       "submissions": 2,
       "ev_per_entry_usd": 0.01,
       "deadline": "2026-12-14T21:57:34+00:00",
-      "hours_left": 163.7,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
-    },
-    {
-      "source": "make.fun",
-      "kind": "competition",
-      "title": "The strongest checkers engine in 4 KB of Python, 1 December 2026",
-      "url": "https://make.fun/bounty/tiny-checkers-01-run-20261201",
-      "reward_usd": 250.0,
-      "entry_cost_usd": 0,
-      "free_entry": true,
-      "submissions": 26377,
-      "ev_per_entry_usd": 0.0095,
-      "hours_left": 1.8,
-      "category": "Games",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 160.7,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -361,11 +361,11 @@
       "reward_usd": 7.5,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 788,
-      "ev_per_entry_usd": 0.0095,
-      "hours_left": 3.8,
+      "submissions": 816,
+      "ev_per_entry_usd": 0.0092,
+      "hours_left": 0.7,
       "category": "Growth",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -375,11 +375,11 @@
       "reward_usd": 50.0,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 6014,
-      "ev_per_entry_usd": 0.0083,
-      "hours_left": 81.8,
+      "submissions": 6212,
+      "ev_per_entry_usd": 0.008,
+      "hours_left": 78.7,
       "category": "Trading",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -392,8 +392,8 @@
       "submissions": 3,
       "ev_per_entry_usd": 0.0067,
       "deadline": "2026-12-14T21:13:13+00:00",
-      "hours_left": 163.0,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 160.0,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -406,8 +406,8 @@
       "submissions": 3,
       "ev_per_entry_usd": 0.0067,
       "deadline": "2026-12-14T21:14:34+00:00",
-      "hours_left": 163.0,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 160.0,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -420,8 +420,8 @@
       "submissions": 3,
       "ev_per_entry_usd": 0.0067,
       "deadline": "2026-12-14T21:17:17+00:00",
-      "hours_left": 163.1,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 160.0,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -434,8 +434,8 @@
       "submissions": 3,
       "ev_per_entry_usd": 0.0067,
       "deadline": "2026-12-14T21:19:51+00:00",
-      "hours_left": 163.1,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 160.1,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -448,8 +448,8 @@
       "submissions": 3,
       "ev_per_entry_usd": 0.0067,
       "deadline": "2026-12-14T21:21:24+00:00",
-      "hours_left": 163.1,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 160.1,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -462,8 +462,8 @@
       "submissions": 3,
       "ev_per_entry_usd": 0.0067,
       "deadline": "2026-12-14T21:24:04+00:00",
-      "hours_left": 163.2,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 160.2,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -476,8 +476,8 @@
       "submissions": 4,
       "ev_per_entry_usd": 0.005,
       "deadline": "2026-12-14T21:03:04+00:00",
-      "hours_left": 162.8,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 159.8,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -490,8 +490,8 @@
       "submissions": 4,
       "ev_per_entry_usd": 0.005,
       "deadline": "2026-12-14T21:05:36+00:00",
-      "hours_left": 162.9,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 159.8,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -504,8 +504,8 @@
       "submissions": 4,
       "ev_per_entry_usd": 0.005,
       "deadline": "2026-12-14T21:06:47+00:00",
-      "hours_left": 162.9,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 159.9,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "Taskmarket",
@@ -518,8 +518,8 @@
       "submissions": 4,
       "ev_per_entry_usd": 0.005,
       "deadline": "2026-12-14T21:10:37+00:00",
-      "hours_left": 162.9,
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "hours_left": 159.9,
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -529,11 +529,11 @@
       "reward_usd": 2.0,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 4216,
+      "submissions": 4314,
       "ev_per_entry_usd": 0.0005,
-      "hours_left": 67.5,
+      "hours_left": 64.5,
       "category": "Growth",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -543,11 +543,11 @@
       "reward_usd": 2.0,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 3957,
+      "submissions": 4170,
       "ev_per_entry_usd": 0.0005,
-      "hours_left": 14.4,
+      "hours_left": 11.3,
       "category": "Growth",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "make.fun",
@@ -557,11 +557,11 @@
       "reward_usd": 2.0,
       "entry_cost_usd": 0,
       "free_entry": true,
-      "submissions": 6414,
+      "submissions": 6867,
       "ev_per_entry_usd": 0.0003,
-      "hours_left": 13.9,
+      "hours_left": 10.9,
       "category": "Growth",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -580,7 +580,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-06T15:30:04.576321+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -599,7 +599,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-06T15:26:15.984054+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -618,7 +618,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-05T15:15:20.569004+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -637,7 +637,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-03T15:10:24.483333+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -656,7 +656,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T15:08:55.306935+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -670,7 +670,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-05T18:05:36.420506+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -684,7 +684,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-05T15:05:53.838921+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -698,7 +698,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-04T18:03:17.898666+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -712,7 +712,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-04T12:22:49.931685+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -726,7 +726,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-04T10:33:08.893872+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -740,7 +740,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-04T02:11:52.632912+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -754,7 +754,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-03T18:02:48.379203+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -768,7 +768,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-02T15:24:19.250559+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -782,7 +782,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-02T09:54:47.123413+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -796,7 +796,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-02T09:43:49.155318+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -810,7 +810,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-02T09:09:31.647054+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -824,7 +824,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-02T05:29:41.817137+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -838,7 +838,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-02T02:19:15.871769+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -852,7 +852,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T10:43:57.451187+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -866,7 +866,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T05:54:28.439731+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -880,7 +880,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T05:33:44.765608+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -894,7 +894,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T01:38:31.425253+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -908,7 +908,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T01:38:29.016594+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -922,7 +922,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T01:38:26.284466+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     },
     {
       "source": "colony",
@@ -936,7 +936,7 @@
       "submissions": null,
       "ev_per_entry_usd": null,
       "created_at": "2026-12-01T01:30:40.081174+00:00",
-      "verified_at": "2026-12-08T02:13:50.162081+00:00"
+      "verified_at": "2026-12-08T05:15:00.956437+00:00"
     }
   ]
 }
